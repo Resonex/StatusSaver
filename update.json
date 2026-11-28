@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
+  "versionCode": 6,
   "versionName": "1.0.1",
   "apkUrl": "https:\/\/github.com\/Resonex\/StatusSaver\/releases\/download\/v1.0.1\/StatusSaver.apk",
-  "changelog": "For this update, you'll need to uninstall the current old app you have to be able to successfully install the new version, we're sorry for this but there was a change in sign keys and you'll face issues installing this new update if you still have the old one.\n\n\nYou can download the latest version from our official website, just open your chrome browser and type this exactly:\n\nhttps:\/\/astatus.name.ng \n\nOr\n\nastatus.name.ng\n\nand download the latest version. Thank you for using Astatus Saver."
+  "changelog": "Improved stability, download managers and enhanced all downloader browser.\n\nImproved app UI and designs."
 }
