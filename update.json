@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
+  "versionCode": 8,
   "versionName": "1.0.1",
   "apkUrl": "https:\/\/github.com\/Resonex\/StatusSaver\/releases\/download\/v1.0.1\/StatusSaver.apk",
-  "changelog": "Improved stability, download managers and enhanced all downloader browser.\n\nImproved app UI and designs."
+  "changelog": "• Fixed update loop\n• Improved UI with custom colors\n• Added universal downloader browser"
 }
